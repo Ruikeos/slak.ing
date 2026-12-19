@@ -28,7 +28,7 @@ jobs:
       - name: Generate URL Shortener
         uses: pndurette/gh-pages-url-shortener-action@v2
         with:
-          default_redirect: "https://bulbapedia.bulbagarden.net/wiki/Slaking"
+          default_redirect: "https://bulbapedia.bulbagarden.net/wiki/Slaking_(Pok%C3%A9mon)"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
