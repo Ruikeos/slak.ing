@@ -1,5 +1,5 @@
 ---
-rks: "https://ruikeos.net0"
+rks: "https://ruikeos.net"
 tim: "https://modrinth.com/user/tmetcalfe89"
 tim/mr: "https://modrinth.com/user/tmetcalfe89"
 tim/cf: "https://www.curseforge.com/members/timinc/projects"
@@ -9,8 +9,39 @@ gito/mr: "https://modrinth.com/user/Gitoido"
 gito/cf: "https://www.curseforge.com/members/gitoido/projects"
 gito/git: "https://github.com/orgs/gitoido-mc/repositories"
 wundati: "https://modrinth.com/user/wundati"
+wundati/LIVE: "https://www.twitch.tv/wundati"
 wundati/mr: "https://modrinth.com/user/wundati"
 malware: "https://www.curseforge.com/download/app"
+mod/mr: "https://modrinth.com/mod/cobblemon"
+mod/cf: "https://www.curseforge.com/minecraft/mc-mods/cobblemon"
+mp/mr/fb: "https://modrinth.com/modpack/cobblemon-fabric"
+mp/mr/nf: "https://modrinth.com/modpack/cobblemon-neoforge"
+mp/mr/wc: "https://modrinth.com/modpack/cobblemon-world-cup"
+mp/cf/fb: "https://www.curseforge.com/minecraft/modpacks/cobblemon-fabric"
+mp/cf/nf: "https://www.curseforge.com/minecraft/modpacks/cobblemon-neoforge"
+suspicious_link: "https://discord.gg/cobblemon"
 slakoth: "https://bulbapedia.bulbagarden.net/wiki/Slakoth_(Pok%C3%A9mon)"
 vigoroth: "https://bulbapedia.bulbagarden.net/wiki/Vigoroth_(Pok%C3%A9mon)"
 slaking: "https://bulbapedia.bulbagarden.net/wiki/Slaking_(Pok%C3%A9mon)"
+# Pokemon
+db/p/0001: "https://bulbapedia.bulbagarden.net/wiki/Bulbasaur_(Pok%C3%A9mon)"
+# Move
+db/m/0001: "https://bulbapedia.bulbagarden.net/wiki/Pound"
+# Ability
+db/a/0001: "https://bulbapedia.bulbagarden.net/wiki/Overgrow"
+# Item / Block
+db/i/0001: "https://bulbapedia.bulbagarden.net/wiki/Dirt"
+# Biome
+db/b/0001: "https://bulbapedia.bulbagarden.net/wiki/Plains"
+# Dimension
+db/d/0001: "https://bulbapedia.bulbagarden.net/wiki/Overworld"
+# Structures / Features
+db/s/0001: "https://bulbapedia.bulbagarden.net/wiki/Gimmighoul_Tower"
+# Entities
+db/e/0001: "https://bulbapedia.bulbagarden.net/wiki/Villager"
+# Enchantments
+db/unk1/0001: "https://bulbapedia.bulbagarden.net/wiki/Looting_III"
+# Minecraft Status Effects
+db/unk2/0001: "https://bulbapedia.bulbagarden.net/wiki/Poison_(MC Effect)"
+# Pokemon Status Effects
+db/unk3/0001: "https://bulbapedia.bulbagarden.net/wiki/Poison_(PM Effect)"
